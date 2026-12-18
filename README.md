@@ -130,10 +130,10 @@ If the board does not connect or upload fails: hold **FLASH**, briefly press **R
 
 | Example | Board version | Description |
 |---------|---------------|-------------|
-| [LED](SW/LED) | both | Cycles the RGB LED through red, green, blue and white |
-| [SHT40](SW/SHT40) | SHT40 | Temperature and humidity to Serial Monitor |
-| [SHT40_OLED_13](SW/SHT40_OLED_13) | SHT40 | Temperature and humidity on a [1.3" 128×64 OLED display](https://www.laskakit.cz/laskakit-oled-displej-128x64-1-3--i2c/) connected via μŠup |
-| [STCC4](SW/STCC4) | STCC4 + SHT40 | CO₂, temperature and humidity to Serial Monitor |
+| [LED](SW/Simple/LED) | both | Cycles the RGB LED through red, green, blue and white |
+| [SHT40](SW/Simple/SHT40) | SHT40 | Temperature and humidity to Serial Monitor |
+| [SHT40_OLED_13](SW/Simple/SHT40_OLED_13) | SHT40 | Temperature and humidity on a [1.3" 128×64 OLED display](https://www.laskakit.cz/laskakit-oled-displej-128x64-1-3--i2c/) connected via μŠup |
+| [STCC4](SW/Simple/STCC4) | STCC4 + SHT40 | CO₂, temperature and humidity to Serial Monitor |
 
 Required libraries:
 - [Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) — LED
@@ -150,7 +150,7 @@ Required libraries:
 | Folder | Contents |
 |--------|----------|
 | `HW` | Schematic (PDF) |
-| `Production` | Gerber data, BOM and CPL for JLCPCB |
+| `Production` | Board file (.brd), Gerber data, BOM and CPL for JLCPCB |
 | `3D` | 3D model of the board (STEP, Fusion 360) |
 | `SW` | Example codes for Arduino IDE |
 
