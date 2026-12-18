@@ -130,10 +130,10 @@ Pokud se deska nepřipojí nebo nahrávání selže: drž **FLASH**, krátce sti
 
 | Ukázka | Verze desky | Popis |
 |--------|-------------|-------|
-| [LED](SW/LED) | obě | Mění barvy RGB LED (červená, zelená, modrá, bílá) |
-| [SHT40](SW/SHT40) | SHT40 | Teplota a vlhkost do Serial Monitoru |
-| [SHT40_OLED_13](SW/SHT40_OLED_13) | SHT40 | Teplota a vlhkost na [OLED displeji 1,3" 128×64](https://www.laskakit.cz/laskakit-oled-displej-128x64-1-3--i2c/) připojeném přes μŠup |
-| [STCC4](SW/STCC4) | STCC4 + SHT40 | CO₂, teplota a vlhkost do Serial Monitoru |
+| [LED](SW/Simple/LED) | obě | Mění barvy RGB LED (červená, zelená, modrá, bílá) |
+| [SHT40](SW/Simple/SHT40) | SHT40 | Teplota a vlhkost do Serial Monitoru |
+| [SHT40_OLED_13](SW/Simple/SHT40_OLED_13) | SHT40 | Teplota a vlhkost na [OLED displeji 1,3" 128×64](https://www.laskakit.cz/laskakit-oled-displej-128x64-1-3--i2c/) připojeném přes μŠup |
+| [STCC4](SW/Simple/STCC4) | STCC4 + SHT40 | CO₂, teplota a vlhkost do Serial Monitoru |
 
 Potřebné knihovny:
 - [Adafruit NeoPixel](https://github.com/adafruit/Adafruit_NeoPixel) — LED
@@ -150,7 +150,7 @@ Potřebné knihovny:
 | Složka | Obsah |
 |--------|-------|
 | `HW` | Schéma (PDF) |
-| `Production` | Gerber data, BOM a CPL pro JLCPCB |
+| `Production` | Soubor desky (.brd), Gerber data, BOM a CPL pro JLCPCB |
 | `3D` | 3D model desky (STEP, Fusion 360) |
 | `SW` | Ukázkové kódy pro Arduino IDE |
 
